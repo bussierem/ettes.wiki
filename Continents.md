@@ -1,13 +1,13 @@
 # Continents of Ettes
 
-## Shult
+## [[Shult]]
 
-## Orise
+## [[Orise]]
 
-## Ismir
+## [[Ismir]]
 
-## Kald
+## [[Kald]]
 
-## Senna
+## [[Senna]]
 
-## Fils & Hida
+## [[Fils]] & [[Hida]]
