@@ -1,0 +1,31 @@
+# Paphos
+
+## Regions
+Shult is broken up into 3 distinct regions, which are divvied up between the 3 major above-ground kingdoms.
+### Nophos
+The northern region of Paphos.  Control of the region is split between 
+
+### Miphos
+The middle region of Paphos, which is bisected by the [[PAPHOS_MTN_1]] range.
+
+### Sophos
+The southern region of Paphos.
+
+### Orise
+Although not one of the 3 regions of Shult, [[Orise]] is technically part of the continent.  For more details however, refer to the [[Orise]] main page.
+
+## Geography
+TODO
+
+## Kingdoms
+There are 3 main kingdoms in Paphos, along with a Dwarven stronghold in the [[PAPHOS_MTN_1]] range.
+### MAIN
+
+### SECOND
+
+### Tesket
+
+### DORF
+
+## History
+TODO
