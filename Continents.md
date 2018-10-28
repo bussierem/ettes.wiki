@@ -1,7 +1,7 @@
 # Continents of Ettes
 
-## [[Shult]]
-The largest continent in Ettes, one of the 3 main settled continents, and home of [[MAIN_KINGDOM]], the largest empire in Ettes.  Also includes [[Orise]], which is a separate entity of its own from the rest of Shult through isolation and independence.
+## [[Paphos]]
+The largest continent in Ettes, one of the 3 main settled continents, and home of [[MAIN_KINGDOM]], the largest empire in Ettes.  Also includes [[Orise]], which is a separate entity of its own from the rest of Paphos through isolation and independence.
 
 ## [[Senna]]
 The second of the 3 main settled continents of Ettes, and home of [[SECOND_KINGDOM]], a rival kingdom to [[MAIN_KINGDOM]].  Home also to the second largest mountain in Ettes, [[MOUNTAIN_2]].
