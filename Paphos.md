@@ -20,12 +20,16 @@ TODO
 ## Kingdoms
 There are 3 main kingdoms in Paphos, along with a Dwarven stronghold in the [[PAPHOS_MTN_1]] range.
 ### Arkados
+TODO
 
 ### Damastris
+TODO
 
 ### Tesket
+TODO
 
 ### Nimarum
+TODO
 
 ## History
 TODO
