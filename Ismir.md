@@ -13,7 +13,7 @@ TODO
 
 ## Kingdoms
 Ismir has only one known civilization, but the relatively unknown nature of the continent means that there may be more somewhere.
-### Vidhelm
+### [[Vidhelm]]
 TODO
 
 ## History
