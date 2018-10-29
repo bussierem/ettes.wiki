@@ -25,7 +25,7 @@ There are 3 main kingdoms in Paphos, along with a Dwarven stronghold in the [[PA
 
 ### Tesket
 
-### DORF
+### Nimarum
 
 ## History
 TODO
