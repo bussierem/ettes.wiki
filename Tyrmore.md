@@ -13,13 +13,13 @@ TODO
 
 ## Kingdoms
 There are 2 main kingdoms in Tyrmore, along with a Dwarven stronghold underneath [[LARGEST_MTN]].
-### Droghed
+### [[Droghed]]
 TODO
 
-### Gormveigh
+### [[Gormveigh]]
 TODO
 
-### Bazdul
+### [[Bazdul]]
 TODO
 
 ## History
