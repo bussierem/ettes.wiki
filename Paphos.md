@@ -3,13 +3,13 @@
 ## Regions
 Paphos is broken up into 3 distinct regions, which are divvied up between the 3 major above-ground kingdoms.
 ### Nophos
-The northern region of Paphos.  Control of the region is split between 
+The northern region of Paphos.  Control of the region is split between two of the major kingdoms, [[Damastris]] and [[Tesket]].
 
 ### Miphos
 The middle region of Paphos, which is bisected by the [[PAPHOS_MTN_1]] range.
 
 ### Sophos
-The southern region of Paphos.
+The southern region of Paphos, and home to [[Arkados]], the largest kingdom in Paphos.
 
 ### Orise
 Although not one of the 3 regions of Paphos, [[Orise]] is technically part of the continent.  For more details however, refer to the [[Orise]] main page.
