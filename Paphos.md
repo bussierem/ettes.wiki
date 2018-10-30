@@ -14,7 +14,7 @@ The southern region of Paphos, and home to [[Arkados]], the largest kingdom in P
 ### Orise
 Although not one of the 3 regions of Paphos, [[Orise]] is technically part of the continent.  For more details however, refer to the [[Orise]] main page.
 
-## Geography
+## [[Geography|Geographical-Landmarks]]
 TODO
 
 ## Kingdoms
