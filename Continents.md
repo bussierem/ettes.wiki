@@ -15,5 +15,7 @@ While one of the larger continents, it remains mostly uninhabited.  All attempts
 ## [[Hida]] & [[Fils]]
 The polar continents of Ettes - [[Hida]] in the north, and [[Fils]] in the south.  Assumed completely uninhabitable due to the extreme weather and cold in each, used only for research purposes.
 
+***
 
 # Continental Map
+![Continental-Map](https://github.com/bussierem/ettes/blob/master/Continental%20Map.png)
