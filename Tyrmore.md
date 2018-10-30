@@ -12,7 +12,7 @@ The southern half of Tyrmore.  While there is the Dwarven stronghold [[Bazdul]] 
 TODO
 
 ## Kingdoms
-There are 2 main kingdoms in Tyrmore, along with a Dwarven stronghold underneath [[LARGEST_MTN]].
+There are 2 main kingdoms in Tyrmore, along with a Dwarven stronghold underneath [[Slieve Uallach]].
 ### [[Droghed]]
 TODO
 
