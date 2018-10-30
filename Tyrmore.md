@@ -6,7 +6,7 @@ Tyrmore consists of 2 regions, with one that remains outside the control of the 
 The northern half of Tyrmore.  This region is entirely controlled by [[Droghed]] and its sister kingdom, [[Gormveigh]]. 
 
 ### Liscarn
-The southern half of Tyrmore.  While there is the Dwarven stronghold [[Bazdul]] in the far south of the region in [[Slieve Uallach]], the actual territory is still hotly disputed with the regions inhabitants, and the kingdoms in Eskra
+The southern half of Tyrmore.  While there is the Dwarven stronghold [[Bazdul]] in the far south of the region in [[Slieve Uallach]], the actual territory is still hotly disputed between the region's inhabitants and the kingdoms in Eskra
 
 ## [[Geography|Geographical-Landmarks]]
 TODO
