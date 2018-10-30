@@ -3,7 +3,7 @@
 ## Regions
 The small continent of Paxia is split into 3 main regions, although the entire continent is ruled from the massive city state of [[Cypricus]]
 ### Altum
-The southernmost region in Paxia and also the largest region, containing [[SECOND_MTN]].
+The southernmost region in Paxia and also the largest region, containing [[Mt Prisca]].
 
 ### Thrace
 Thrace is the region in the center of Paxia, and is also appropriately the home to [[Cypricus]], the great city state that rules over the entire continent.
