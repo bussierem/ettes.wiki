@@ -11,7 +11,7 @@ Thrace is the region in the center of Paxia, and is also appropriately the home 
 ### Cado
 The northernmost region in Paxia, a mediterranean and largely agrarian region for [[Cypricus]]
 
-## Geography
+## [[Geography|Geographical-Landmarks]]
 TODO
 
 ## Kingdoms
