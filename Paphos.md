@@ -13,10 +13,18 @@ The southern region of Paphos, and home to [[Arkados]], the largest kingdom in P
 
 ### Orise
 Although not one of the 3 regions of Paphos, [[Orise]] is technically part of the continent.  For more details however, refer to the [[Orise]] main page.
-
+***
 ## [[Geography|Geographical-Landmarks]]
-TODO
+### Cid Bay
 
+### Myra Desert
+
+### Attrion Mountains
+
+### Nehal Desert
+
+### Edol River
+***
 ## Kingdoms
 There are 3 main kingdoms in Paphos, along with a Dwarven stronghold in the [[Attrion|Attrion-Mountains]] mountain range.
 ### [[Arkados]]
@@ -30,6 +38,6 @@ TODO
 
 ### [[Nimarum]]
 TODO
-
+***
 ## History
 TODO
