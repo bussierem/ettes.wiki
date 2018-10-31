@@ -8,7 +8,7 @@ The northern and eastern sections of Ismir.  There are no known (or at least dis
 ### Idda
 The southern and western sections of Ismir.  There is a single Dwarven stronghold known to inhabit Idda.
 
-## [[Geography|Geographical-Landmarks]]
+## [[Geographical Landmarks]]
 TODO
 
 ## Kingdoms
