@@ -2,6 +2,6 @@
 _An evolving high-fantasy medieval world meant to span multiple campaigns_
 
 * [[Continents]]
-* [[History]]
+* [[History|History-of-Ettes]]
 * [[Races]]
 * [[Magic]]
