@@ -1,4 +1,4 @@
-# The Kingdom of Nimarum  ([[Map|Nimarum-Map]])
+# The Dwarven Stronghold Nimarum  ([[Map|Nimarum-Map]])
 
 ## Overview
 
