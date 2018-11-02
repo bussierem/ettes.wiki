@@ -1,6 +1,5 @@
-# The Kingdom of Arkados
-## [[Map of Arkados|Arkados-Map]]
-***
+# The Kingdom of Arkados  ([[Map|Arkados-Map]])
+
 ## Overview
 
 ***
