@@ -5,5 +5,3 @@ _An evolving high-fantasy medieval world meant to span multiple campaigns_
 * [[History]]
 * [[Races]]
 * [[Magic]]
-* [[Kingdoms]]
-* [[Religion]]
