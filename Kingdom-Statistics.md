@@ -4,7 +4,6 @@ These are also located in the page for each kingdom
 ## [[Paphos]]
 ![Arkados_stats](https://github.com/bussierem/ettes/blob/master/kingdom_stats/Arkados.png)
 ![Damastris_stats](https://github.com/bussierem/ettes/blob/master/kingdom_stats/Damastris.png)
-![Tesket_stats](https://github.com/bussierem/ettes/blob/master/kingdom_stats/Tesket.png)
 ![Nimarum_stats](https://github.com/bussierem/ettes/blob/master/kingdom_stats/Nimarum.png)
 ***
 ## [[Paxia]]
