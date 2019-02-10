@@ -5,7 +5,7 @@
 ***
 
 ## [[Paphos]]
-The largest continent in Ettes, one of the 3 main settled continents.  Also includes [[Orise]], which is a separate entity of its own from the rest of Paphos through isolation and independence.
+The largest continent in Ettes, one of the 3 main settled continents.  Also includes [[Orise]], which is a separate entity of its own, separated from the rest of Paphos through isolation and independence.
 
 ## [[Tyrmore]]
 The second of the 3 main settled continents of Ettes, and home of [[Droghed]], a rival kingdom to [[Arkados]].  Home also to the second largest mountain in Ettes, [[Slieve Uallach]].
