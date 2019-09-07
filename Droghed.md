@@ -17,6 +17,9 @@
 ### Notes
 ***
 ## Districts
+
+***
+## Economy
 ### Primary Exports:
 ### Trade Partners:
 ### Wealth Distribution:
@@ -24,9 +27,6 @@
 - Upper Class:
 - Middle Class:
 - Lower Class:
-***
-## Economy
-
 ***
 ## Religion
 
