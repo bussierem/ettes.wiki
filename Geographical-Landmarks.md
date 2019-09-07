@@ -1,1 +1,0 @@
-![Major Landmarks](https://github.com/bussierem/ettes/blob/master/Landmark%20Map.png)
