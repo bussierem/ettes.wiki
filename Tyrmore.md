@@ -38,3 +38,4 @@ TODO
 ## MISC NOTES/TODOs
 * Liscarn should be peppered with underground towns that built out from mining zones.  Bazdul would send prospectors out into Liscarn to find veins of ore etc, and a town would sprint up "inside" the mine, expanding into the mine as it got emptied out and branches of the mine were abandoned
   * These same places would often be made into easily defensible forts and staging areas during times of war with Droghed and Gormveigh
+  * This would have not happened in response to a need for more materials -- Slieve Uallach is not in danger of running out.  Instead it would be a need for forts and watchtowers for war and for defending their holdings in Liscarn, which would be dual-purposed to also be positioned above veins of precious metals
