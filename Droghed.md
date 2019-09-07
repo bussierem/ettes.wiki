@@ -61,7 +61,7 @@ A more detailed history of this can be found in both the [[History|Droghed#Histo
 - Due to a combination of their position in **COALITION** and their agricultural success, Droghed began rapidly expanding as a prominent city.
 - This expansion and recognition led to them taking over **COALITION** and disbanding it, but promising to still maintain the reasons for it
   - **NOTE:**  Around this time is also when Gormveigh would discover Droghed, and they would form an alliance
-    - This alliance would be a big part of Gormveigh's recognition and power.
+    - This alliance would be a big part of Droghed's recognition and power.
   - This would include training and maintaining a standing army, and administration/training of other militia in southern Eskra.
 - Due to the decent variety of climates and geographic features nearby Droghed, this army would actually have been well trained on a variety of different terrains and climates
   - Desert, Mountains, Forests, Plains, Swampland, and even minor water engagements (although no Navy)
