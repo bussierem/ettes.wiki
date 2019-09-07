@@ -49,3 +49,6 @@ One of the three main Dwarven strongholds, [[Nimarum]] is cut deep into the [[At
 ***
 ## History
 TODO
+***
+## MISC NOTES/TODOs
+* There needs to be a place on the eastern coast of Sophos that isn't really a *kingdom*, but is rather a massive sprawling commerce center with many towns nearby it.  The commerce center acts as a staging area for trade between Phobos and Tyrmore, to avoid needing to navigate the Strait of the Crushol.
