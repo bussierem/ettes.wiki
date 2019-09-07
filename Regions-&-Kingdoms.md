@@ -1,32 +1,36 @@
 ![Regional-Map](https://github.com/bussierem/ettes/blob/master/Regional%20Map.png)
 
-# [[Phobos]]
-
-## Nophos
-
-## Miphos
-
-## sophos
+## [[Phobos]]
+* **Nophos**
+  * [[Damastris]]
+  * [[Tesket]]
+* **Miphos**
+  * [[Nimarum]]
+* **Sophos**
+  * [[Arkados]]
+* **Orise**
+  * [[Inyl Anore]]
 
 ***
 
-# [[Tyrmore]]
-
-## Liscarn
-
-## Eskra
+## [[Tyrmore]]
+* **Eskra**
+  * [[Droghed]]
+  * [[Gormveigh]]
+* **Liscarn**
+  * [[Bazdul]]
 
 ***
 
 ## [[Paxia]]
 * **Cado**
 * **Thrace**
-  * Cypricus
+  * [[Cypricus]]
 * **Altum**
 
 ***
 
 ## [[Ismir]]
 * **Idda**
-  * Vidhelm
+  * [[Vidhelm]]
 * **Aard**
