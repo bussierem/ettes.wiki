@@ -72,40 +72,40 @@ A more detailed history of this can be found in both the [[History|Droghed#Histo
 - Droghed would find that the Navy was not all that useful for fighting against Bazdul, and as a result Naval size would be downsized, but a small floating Navy would be maintained in the case of defending the city or their mercantile fleet.
 ***
 ## Foreign Affairs
-- Kingdom Relations
-	- Gormveigh
-		- each started independently of the other
-		- Gormveigh's famed explorers and woodsman eventually came across Droghed
-		- Discussions revealed to the leaders of Droghed that the high quality lumber from the forests of Gormveigh could be highly beneficial to Droghed's efforts to build their bridges.
-		- An alliance was struck between the two fledgling cities to trade lush food and goods from Droghed in return for high quality lumber and craftworks from Gormveigh
-		- This high quality lumber was a turning point that allowed Droghed to occupy much larger swaths of the marsh they lived above
-		- The cities have stayed mostly at peace through their history due to slowly growing into a symbiotic relationship -- if either tried to make war against the other, and destruction they do to each other only hurts their own economy.
-		- in modern day, the two are inseparable sister-kingdoms with large trade routes between them.
-	- Bazdul
-		- relationship with Bazdul goes through an incongrous fluctuation between tenuous trade and peace, and near to outright war
-		- This is mostly due to the iron grip Bazdul holds on Liscarn, the southern region of Tyrmore
-			- Many rulers in the north find themselves wishing to expand, resulting in war
-			- Other rulers realize the benefit of the crafstmanship, masonry, and gems that come from trade, and will attempt to patch things up
-		- As a result of this fluctuation between peace and war, Bazdul has quite an upper hand in negotiations, and thus has been able to make more demands on Droghed at times, especially during the transition from wartime to peace.
-	- Arkados
-		- Due in part to the massive distance between the two kingdoms, the relationship with Arkados has always been a peaceful one, born entirely through commerce.  Arkados is singly responsible for sparking a massive reconstruction process of Droghed in order to accomodate new trade between the continents after explorers from Arkados came across Droghed (see [[The Bounty Accords]] for more information)
-		- Droghed now plays host to a healthy amount of tourism from Phobos
-		- Droghed is the primary staging area of any trade that happens between Phobos and Tyrmore
-		- Arkados provides Droghed and Gormveigh with a large amount of artisan goods, 'exotic' spices, plants, and animals, and many other crops that might not grow as well in the marshes of Droghed.
-	- Inyl Anore
-		- Trade with Inyl Anore consists entirely of luxury goods -- There is no critical goods that Inyl Anore can provide Droghed with.  As a result, trade is sparse, but when Elven ships come to port in Droghed, it is a very big deal especially amongst the wealthy.
-		- Relations with the Elves fluctuate nearly as much as relations with Bazdul, due mostly to the relationship Inyl Anore has with Bazdul
-			- See [[Inyl Anore]] for more details
-		- When Droghed goes to war with Bazdul, Inyl Anore will often halt trade with them as a sign of respect to Bazdul
-			- Since Droghed does not depend on Inyl Anore for any critical goods in their economy, this has never been deemed enough of an issue to prevent war.
-		- Strangely enough, when war stops between Bazdul and Droghed, Inyl Anore will almost immediately begin trade again with Droghed, completely unfazed by the attack on their allies.
-- The Bounty Accords
-	- many decades ago, Arkados had sent out a fleet of ships to explore what (to them) was the "unexplored" continent of Tyrmore.  While most ships arrived at either uninhabited parts of the west coast or small villages, the flagship of the fleet, "The Harken", arrived at Droghed.
-	- Due to the size of The Harken, they couldn't risk docking at the smaller and less stable docks created by Droghed, and sent ashore only small boats to talk
-	- Peace accords were swiftly reached after realizing the bounty of materials and goods that Droghed and Gormveigh could supply, and a trade treaty was struck between Arkados and Droghed (named "The Bounty Accords").
-	- As a result of this, after The Harken departed, the then-city of Droghed went into overdrive, planning and preparing to become a new trade hub between the two continents.
-	- Over the next few years, they imported stone from nearby mountains and converted the majority of the old wooden-stilt docks and bridges into stone with deeper foundations, still leaving all the necessary room for their farms.
-	- They also massively expanded their docks to support the much larger ships anticipated, and over the next 10 years began constructing their own small fleet of large mercantile vessels -- a fleet that continues to grow.
+### Kingdom Relations
+#### Gormveigh
+- each started independently of the other
+- Gormveigh's famed explorers and woodsman eventually came across Droghed
+- Discussions revealed to the leaders of Droghed that the high quality lumber from the forests of Gormveigh could be highly beneficial to Droghed's efforts to build their bridges.
+- An alliance was struck between the two fledgling cities to trade lush food and goods from Droghed in return for high quality lumber and craftworks from Gormveigh
+- This high quality lumber was a turning point that allowed Droghed to occupy much larger swaths of the marsh they lived above
+- The cities have stayed mostly at peace through their history due to slowly growing into a symbiotic relationship -- if either tried to make war against the other, and destruction they do to each other only hurts their own economy.
+- in modern day, the two are inseparable sister-kingdoms with large trade routes between them.
+#### Bazdul
+- relationship with Bazdul goes through an incongrous fluctuation between tenuous trade and peace, and near to outright war
+- This is mostly due to the iron grip Bazdul holds on Liscarn, the southern region of Tyrmore
+	- Many rulers in the north find themselves wishing to expand, resulting in war
+	- Other rulers realize the benefit of the crafstmanship, masonry, and gems that come from trade, and will attempt to patch things up
+- As a result of this fluctuation between peace and war, Bazdul has quite an upper hand in negotiations, and thus has been able to make more demands on Droghed at times, especially during the transition from wartime to peace.
+#### Arkados
+- Due in part to the massive distance between the two kingdoms, the relationship with Arkados has always been a peaceful one, born entirely through commerce.  Arkados is singly responsible for sparking a massive reconstruction process of Droghed in order to accomodate new trade between the continents after explorers from Arkados came across Droghed (see [[The Bounty Accords]] for more information)
+- Droghed now plays host to a healthy amount of tourism from Phobos
+- Droghed is the primary staging area of any trade that happens between Phobos and Tyrmore
+- Arkados provides Droghed and Gormveigh with a large amount of artisan goods, 'exotic' spices, plants, and animals, and many other crops that might not grow as well in the marshes of Droghed.
+#### Inyl Anore
+- Trade with Inyl Anore consists entirely of luxury goods -- There is no critical goods that Inyl Anore can provide Droghed with.  As a result, trade is sparse, but when Elven ships come to port in Droghed, it is a very big deal especially amongst the wealthy.
+- Relations with the Elves fluctuate nearly as much as relations with Bazdul, due mostly to the relationship Inyl Anore has with Bazdul
+	- See [[Inyl Anore]] for more details
+- When Droghed goes to war with Bazdul, Inyl Anore will often halt trade with them as a sign of respect to Bazdul
+	- Since Droghed does not depend on Inyl Anore for any critical goods in their economy, this has never been deemed enough of an issue to prevent war.
+- Strangely enough, when war stops between Bazdul and Droghed, Inyl Anore will almost immediately begin trade again with Droghed, completely unfazed by the attack on their allies.
+### The Bounty Accords
+- many decades ago, Arkados had sent out a fleet of ships to explore what (to them) was the "unexplored" continent of Tyrmore.  While most ships arrived at either uninhabited parts of the west coast or small villages, the flagship of the fleet, "The Harken", arrived at Droghed.
+- Due to the size of The Harken, they couldn't risk docking at the smaller and less stable docks created by Droghed, and sent ashore only small boats to talk
+- Peace accords were swiftly reached after realizing the bounty of materials and goods that Droghed and Gormveigh could supply, and a trade treaty was struck between Arkados and Droghed (named "The Bounty Accords").
+- As a result of this, after The Harken departed, the then-city of Droghed went into overdrive, planning and preparing to become a new trade hub between the two continents.
+- Over the next few years, they imported stone from nearby mountains and converted the majority of the old wooden-stilt docks and bridges into stone with deeper foundations, still leaving all the necessary room for their farms.
+- They also massively expanded their docks to support the much larger ships anticipated, and over the next 10 years began constructing their own small fleet of large mercantile vessels -- a fleet that continues to grow.
 ***
 ## Magic in Droghed
 ***
