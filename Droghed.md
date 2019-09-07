@@ -1,6 +1,7 @@
 # The Kingdom of Droghed  ([[Map|Droghed-Map]])
 
 ## Overview
+**TODO**
 - **Demonym**:  Droghan
 - Built on marshland
 - Started purely agrarian
@@ -48,21 +49,23 @@ Together with the Arkadians, Droghed crafted a document over the next few months
 As they prepared to leave, they also discussed at length with the Droghan dockworkers about the possibility of expanding the docks of Droghed to properly extend into deeper waters, be reinforced, and expanded to support more trade.  Droghed merchants very much agreed, and would go on to discuss this with their superiors.
 
 ### The Foundations Project
-*TODO*
+**TODO**
 ### The Charred Fields War
-*TODO*
+**TODO**
 ### The Siege of Uallach
-*TODO*
+**TODO**
 ### The Age of Plenty
-*TODO*  (SHORT "MODERN DROGHED" DESCRIPTION)
+**TODO**  (SHORT "MODERN DROGHED" DESCRIPTION)
 
 ***
 ## Government
+**TODO**
 ### Type
 ### Current Leader
 ### Notes
 ***
 ## Economy
+**TODO**
 ### Primary Exports:
 ### Trade Partners:
 ### Wealth Distribution:
@@ -72,7 +75,7 @@ As they prepared to leave, they also discussed at length with the Droghan dockwo
 - Lower Class:
 ***
 ## Religion
-*TODO*
+**TODO**
 ***
 ## Military
 ### Modern Military
@@ -116,7 +119,7 @@ A more detailed history of this can be found in both the [[History|Droghed#Histo
 #### The Forest and the Fields Pact
 **TODO**
 #### The Bounty Accords
-*TODO*
+**TODO**
 - 45 years ago, Arkados had sent out a fleet of ships to explore what (to them) was the "unexplored" continent of Tyrmore.  While most ships arrived at either uninhabited parts of the west coast or small villages, the flagship of the fleet, "The Harken", arrived at Droghed.
 - Due to the size of The Harken, they couldn't risk docking at the smaller and less stable docks created by Droghed, and sent ashore only small boats to talk
 - Peace accords were swiftly reached after realizing the bounty of materials and goods that Droghed and Gormveigh could supply, and a trade treaty was struck between Arkados and Droghed (named "The Bounty Accords").
@@ -125,7 +128,7 @@ A more detailed history of this can be found in both the [[History|Droghed#Histo
 - They also massively expanded their docks to support the much larger ships anticipated, and over the next 10 years began constructing their own small fleet of large mercantile vessels -- a fleet that continues to grow.
 ***
 ## Magic in Droghed
-*TODO*
+**TODO**
 ***
 ## MISC NOTES
 - There should be an ideological group within Droghed that believes that The Bounty Accords marked the downfall of "True Droghed"; Making Droghed into a melting pot, inviting foreigners to their lands, and dragging the kingdom away from its more pure agrarian roots
