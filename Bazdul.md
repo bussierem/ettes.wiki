@@ -24,5 +24,9 @@
 ## History
 
 ***
-## [[Kingdom Statistics]]
-![Bazdul_stats](https://github.com/bussierem/ettes/blob/master/kingdom_stats/Bazdul.png)
+## MISC NOTES AND TODOs
+- Bazulian Dwarves should have their own terms for:
+  - what they call Tyrmore
+  - non-dwarven Tyrans
+  - Slieve Uallach
+    - would they call the mountain "Bazdul" and have named their home after it?
