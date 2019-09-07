@@ -6,7 +6,7 @@
 - Started purely agrarian
 - built city on wooden stilts at first above the marsh
 	- did this to keep the marsh open entirely for farmland
-- The incredibly fertile farmland yielded more crops that Droghed used to trade with other places, especially Gormveigh, Bazdul, and Tesket.
+- The incredibly fertile farmland yielded more crops that Droghed used to trade with other places, especially Gormveigh and Arkados.
 - The Bridges of Droghed
 	- eventually the city upgraded from wooden stilts and rope/plank bridges to stonework pillars and reinforced stone/wood bridges
 	- This upgrade happened as a result of interaction between Arkados and Droghed through The Bounty Accords
@@ -33,43 +33,13 @@
 ***
 ## Military
 ### Modern Military
-
+**TODO**
 ### Military History
 Droghed would have had no need for any kind of military for a long time, due to being a relatively small and undisturbed agrarian society.  The Droghed armed forces sprang out of a combination of necessity, and in a close link to their rise to the kingdom they are today.
 
-The Droghed standing army was borne out of the necessity to defend the steadily expanding Tyrans headed sounth towards Bazdul in search of new lands to settle in.  **COALITION** was eventually formed with Droghed as a member, and after it was disbanded, the armed forces they managed were absorbed into and administrated by Droghed.  After this, Droghed began to more seriously organize and train the military for future wars against Bazdul.
+The Droghed standing army was borne out of the necessity to defend the steadily expanding Tyrans headed sounth towards Bazdul in search of new lands to settle in.  The Expansion Coalition ("Leathnú") was eventually formed with Droghed as a member, and after it was disbanded, the armed forces they managed were absorbed into and administrated by Droghed.  After this, Droghed began to more seriously organize and train the military for future wars against Bazdul.
 
 A more detailed history of this can be found in both the [[History|Droghed#History]] section below, and in the [[History of Tyrmore|Tyrmore#History]]
-#### Settling Tyrmore
-#### Bazdul Raids
-#### COALITION and FIRST_WAR
-#### Droghed's Rise
-#### Droghed's Navy
-- Eventually, Tyrans began expanding southwards for more land
-  - During this time they would eventually move far enough south to encounter the Bazdulian Dwarves
-- Bazdul would realize the incursion of people coming from Eskra, and would eventually form an army to start raiding.
-- Villages and towns would be destroyed, and Tyrans would be push back north trying to defend themselves
-- As things get worse, they turn to some of the larger towns, including Droghed, for help
-- Those larger towns formed a coalition to fight back against the Dwarves
-  - **TODO:  NAME THIS COALITION**
-- This coalition formed a standing army that would work to defend new villages, then train them
-- This sparked the first war with Bazdul
-  - **TODO:  NAME THIS WAR**
-- The result of this war drew a very tenuous border and defined what is now the regions of Eskra and Liscarn
-  - This border is constantly shifting in future wars as a result of annexations, treaties, etc.
-  - The lack of a defining geographic feature for this border makes it difficult to define or enforce, which also sparks wars
-- Due to a combination of their position in **COALITION** and their agricultural success, Droghed began rapidly expanding as a prominent city.
-- This expansion and recognition led to them taking over **COALITION** and disbanding it, but promising to still maintain the reasons for it
-  - **NOTE:**  Around this time is also when Gormveigh would discover Droghed, and they would form an alliance
-    - This alliance would be a big part of Droghed's recognition and power.
-  - This would include training and maintaining a standing army, and administration/training of other militia in southern Eskra.
-- Due to the decent variety of climates and geographic features nearby Droghed, this army would actually have been well trained on a variety of different terrains and climates
-  - Desert, Mountains, Forests, Plains, Swampland, and even minor water engagements (although no Navy)
-- The formation of a Navy would come much later, and actually be a side effect of expanding the port of Droghed to accommodate The Bounty Accords.
-  - This larger space of docks also created a larger space and greater need for large ships that were seaworthy and durable for the trips to Phobos
-  - As a result, this time was also co-opted to making a mildly functional Navy.
-  - Plans for warships and technology for naval encounters would come as a result of trade and discussion with both Gormveigh and Arkados.
-- Droghed would find that the Navy was not all that useful for fighting against Bazdul, and as a result Naval size would be downsized, but a small floating Navy would be maintained in the case of defending the city or their mercantile fleet.
 ***
 ## Foreign Affairs
 ### Kingdom Relations
@@ -82,13 +52,13 @@ A more detailed history of this can be found in both the [[History|Droghed#Histo
 - The cities have stayed mostly at peace through their history due to slowly growing into a symbiotic relationship -- if either tried to make war against the other, and destruction they do to each other only hurts their own economy.
 - in modern day, the two are inseparable sister-kingdoms with large trade routes between them.
 #### Bazdul
-- relationship with Bazdul goes through an incongrous fluctuation between tenuous trade and peace, and near to outright war
+- relationship with Bazdul goes through an incongruous fluctuation between tenuous trade and peace, and near to outright war
 - This is mostly due to the iron grip Bazdul holds on Liscarn, the southern region of Tyrmore
 	- Many rulers in the north find themselves wishing to expand, resulting in war
-	- Other rulers realize the benefit of the crafstmanship, masonry, and gems that come from trade, and will attempt to patch things up
+	- Other rulers realize the benefit of the craftsmanship, masonry, and gems that come from trade, and will attempt to patch things up
 - As a result of this fluctuation between peace and war, Bazdul has quite an upper hand in negotiations, and thus has been able to make more demands on Droghed at times, especially during the transition from wartime to peace.
 #### Arkados
-- Due in part to the massive distance between the two kingdoms, the relationship with Arkados has always been a peaceful one, born entirely through commerce.  Arkados is singly responsible for sparking a massive reconstruction process of Droghed in order to accomodate new trade between the continents after explorers from Arkados came across Droghed (see [[The Bounty Accords]] for more information)
+- Due in part to the massive distance between the two kingdoms, the relationship with Arkados has always been a peaceful one, born entirely through commerce.  Arkados is singly responsible for sparking a massive reconstruction process of Droghed in order to accomodate new trade between the continents after explorers from Arkados came across Droghed (see [[The Bounty Accords|#The-Bounty-Accords]] for more information)
 - Droghed now plays host to a healthy amount of tourism from Phobos
 - Droghed is the primary staging area of any trade that happens between Phobos and Tyrmore
 - Arkados provides Droghed and Gormveigh with a large amount of artisan goods, 'exotic' spices, plants, and animals, and many other crops that might not grow as well in the marshes of Droghed.
@@ -99,8 +69,11 @@ A more detailed history of this can be found in both the [[History|Droghed#Histo
 - When Droghed goes to war with Bazdul, Inyl Anore will often halt trade with them as a sign of respect to Bazdul
 	- Since Droghed does not depend on Inyl Anore for any critical goods in their economy, this has never been deemed enough of an issue to prevent war.
 - Strangely enough, when war stops between Bazdul and Droghed, Inyl Anore will almost immediately begin trade again with Droghed, completely unfazed by the attack on their allies.
-### The Bounty Accords
-- many decades ago, Arkados had sent out a fleet of ships to explore what (to them) was the "unexplored" continent of Tyrmore.  While most ships arrived at either uninhabited parts of the west coast or small villages, the flagship of the fleet, "The Harken", arrived at Droghed.
+### Important Treaties
+#### The Forest and the Fields Pact
+**TODO**
+#### The Bounty Accords
+- 45 years ago, Arkados had sent out a fleet of ships to explore what (to them) was the "unexplored" continent of Tyrmore.  While most ships arrived at either uninhabited parts of the west coast or small villages, the flagship of the fleet, "The Harken", arrived at Droghed.
 - Due to the size of The Harken, they couldn't risk docking at the smaller and less stable docks created by Droghed, and sent ashore only small boats to talk
 - Peace accords were swiftly reached after realizing the bounty of materials and goods that Droghed and Gormveigh could supply, and a trade treaty was struck between Arkados and Droghed (named "The Bounty Accords").
 - As a result of this, after The Harken departed, the then-city of Droghed went into overdrive, planning and preparing to become a new trade hub between the two continents.
@@ -110,6 +83,53 @@ A more detailed history of this can be found in both the [[History|Droghed#Histo
 ## Magic in Droghed
 ***
 ## History
+### Early History
+The area where Droghed now stands was originally settled by a man named Bearnard Droghed, who led his family here over 140 years ago.  Bearnard claimed that he was drawn here by the spirits of the earth, who told him to build his farm here despite the protestations of his friends and family (due to it being a marsh).  After a few harvests where Bearnard far outstripped all of his associates, people began to slowly filter into the marshlands, following Bearnard's lead and building homes on stilts to avoid sinking into the marshlands.  This area quickly established itself as a small agrarian village called Droghed after its "founder".  The area quickly flourished due to the hyper-fertile lands they were growing their crops on, and the area expanded into the size of a large town over the next 40 years, with houses and shelters on stilts being connected by a confusing interconnected bridge system made of rope, planks, and thick wooden stilts.
+
+Over the next 10 years is when Tyran settlers would begin filtering down through the region of Tyrmore now known as Liscarn.  The resulting Dwarven raids on their settlements caused many to come back looking to the larger towns such as Droghed for help defending their fledgling towns, and possibly even helping supply them with crops and food to survive.  Droghed agreed to help, and became known to settlers as a place to go if you needed assistance on your way to laying a claim in the south.  Through this, Droghed began to build a small band of trained soldiers; a combination of militia and some mercenaries from the surrounding towns and villages.
+
+### The Expansion Coalition
+When the time came for [[The Expansion Coalition|Tyrmore#The-Expansion-Coalition]] to be founded, Droghed was the number one candidate in the list of larger towns that banded together to form this organization.  Their combined forces yielded a surprisingly strong military for their size.  After a few years of getting organized, training, and equipping their military, The Expansion Coalition's army marched south to reclaim land from the Dwarves.
+
+### The Tyran Wars
+What would follow would be known as the First and Second Tyran Wars.  Though they were fought 15 years apart from each other, these wars would have very similar intentions and beginnings.  Each war was intended as a hard combined push against the Dwarves in the south, with the intention of reclaiming large swaths of land which they could then defend while they established villages and forts in the area.   The result of each was a large swing in the favor of each side;  The First Tyran War pushed the Dwarves back only a few dozen miles north of Slieve Uallach, while the Second Tyran War was a brutal retaliation by the Dwarves, pushing back and demolishing 90% of the settlements that had been created after the First Tyran War.  The result of these wars combined is what made the boundaries Tyrmore now has today, with Bazdul and The Expansion Coalition agreeing upon the border between the regions of Tyrmore now known as Eskra and Liscarn.
+
+### The Forest and Marsh Pact
+Almost a decade after The Second Tyran War would be the next major turning point in Droghed's history.  It began with the arrival of a group of expert woodsman and travelers, claiming to be from a large city called "Gormveigh" in the northern edges of Tyrmore, in and around the taigas.  They were explorers from Gormveigh, sent out to find new areas to hunt in, and new people to meet.  Droghed diplomats met with them, and over the next few years Droghed and Gormveigh began diplomatic missions to each other, which resulted in the signing of one of the most important documents in Droghed's history.
+
+"The Forest and Marsh" Pact (known locally as "Foraois agus Riasc" [_for-aysh ah-goos ree-usk_]) was named for the homelands of each city, and was an agreement between the two cities to grow together in peace and support each other in order to keep a measure of unity in Eskra.  This was partly out of necessity, and partly for commerce -- Droghed knew they could not fight a war on two fronts, but Gormveigh had a large amount of very strong and sturdy lumber to help Droghed expand, and Gormveigh would certainly benefit from the bountiful harvests of farm food coming from Droghed.   So the treaty was signed by both parties, and has never been broken since -- To this day, the two are considered "sister kingdoms".
+
+### Droghed's Rise
+The Forest and Marsh Pact marked the beginning of a meteoric rise in Droghed's position at the forefront of Tyrmore.  This, along with a few scandals in some of the other cities of The Expansion Coalition, resulted in a political discussion that ended with the disbanding of The Coalition.  The agreement would be that the Coalition members would swear fealty to Droghed, and that the armed forces once managed by the Coalition would be absorbed by Droghed's standing army.  Droghed, in return, would continue to administrate, train, and deploy the army in any situation the Coalition used to, including any future wars with Bazdul.
+
+Between the Forest and Marsh Pact, and the absorption of The Expansion Coalition, Droghed had officially established itself as a true kingdom, and the newly anointed capital of Tyrmore alongside its sister city, Gormveigh.
+
+### The Elves of Inyl Anore
+Shortly following the dissolution of The Expansion Coalition, Droghed's leadership decided that it was time to expand trade across the sea for the first time.  A small trading fleet was sent west, where they rather quickly found themselves on the shores of Orise, the island region of [[Phobos]].  They were greeted by a large armed group of extremely wary Elves, but after a long discussion the Droghan diplomats managed to strike a small, shaky, but altogether fair trade deal with the Elves of [[Inyl Anore]].  This deal would establish the trade of livestock, masonry, and farmed goods from Droghed in return for luxury goods from the master craftsmen Elves.
+
+The behavior of the Elves would remain largely a mystery to Droghed;  They found out later that the Elves consider all Dwarves highly respected, and even have communications and trade with the Bazdulian Dwarves.  Despite this, the Elves seemed to harbor no ill will to the Droghans for their history of violence against the Elves' allies.
+
+### Arkados Arrives
+A short few years after the trade deal with Inyl Anore came the most important moment in Droghed's history.  One morning during the growing season, a ship larger than any Droghed had seen before appeared on the horizon headed for their kingdom.  The military was brought to bear, protecting a cadre of diplomats and merchants as well.  This vessel, obviously realizing it was far to big to fit on the relatively small docks of Droghed without running aground, anchored a ways out in the sea, and sent a few small boats with some men in them.  With the help of magic from one of the newcomers, the Droghan diplomats found the newcomers capable of speaking their language, and diplomatic talks began.
+
+The newcomers introduced themselves as Arkadians, and demonstrated on a map where they hailed from.  They explained that they were explorers sent by their kingdom to discover what, to them, was an unexplored continent.  They talked at length with the Droghan diplomats about peace and trade, and it was soon obvious to the Droghans how important it would be for them to establish trade with these people.
+
+Together with the Arkadians, Droghed crafted a document over the next few months that would be dubbed "The Bounty Accords".  A massive document that acted partly as a peace treaty and partly as a large trade agreement, established a new and extremely beneficial relationship between the two budding kingdoms.  A second document was signed in which the Arkadians promised that their next visit would be a large fleet of trading vessels in several years, laden with exotic goods from the western hemisphere.  With the documents crafted, magically bound, and copied by both parties, the Arkadians got ready to leave back home to get the documents ratified by their superiors back in [[Arkados]].
+
+As they prepared to leave, they also discussed at length with the Droghan dockworkers about the possibility of expanding the docks of Droghed to properly extend into deeper waters, be reinforced, and expanded to support more trade.  Droghed merchants very much agreed, and would go on to discuss this with their superiors.
+
+### The Foundations Project
+
+### The Charred Fields War
+- Trade begins with Inyl Anore
+- Arrival of The Harken
+- The Bounty Accords
+- The Foundations Project
+- The Charred Fields War
+- The First Harken Day
+### The Siege of Uallach
+### The Age of Plenty
+- SHORT "MODERN DROGHED" DESCRIPTION
 
 ***
 ## MISC NOTES AND TODOs
