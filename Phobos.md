@@ -52,3 +52,4 @@ TODO
 ***
 ## MISC NOTES/TODOs
 * There needs to be a place on the eastern coast of Sophos that isn't really a *kingdom*, but is rather a massive sprawling commerce center with many towns nearby it.  The commerce center acts as a staging area for trade between Phobos and Tyrmore, to avoid needing to navigate the Strait of the Crushol.
+* Arkados would have a tradition that every time a new leader comes to power, they immediately make a journey to Droghed to further discuss The Bounty Accords, to decide amicably if either leader has any addendum or modification they would like to make.  This also serves to re-strengthen the alliance between the two.
