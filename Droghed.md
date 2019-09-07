@@ -24,5 +24,5 @@
 ## History
 
 ***
-## [[Kingdom Statistics]]
-![Droghed_stats](https://github.com/bussierem/ettes/blob/master/kingdom_stats/Droghed.png)
+## MISC NOTES AND TODOs
+* There should be an ideological group within Droghed that believes that The Bounty Accords marked the downfall of "True Droghed"; Making Droghed into a melting pot, inviting foreigners to their lands, and dragging the kingdom away from its more pure agrarian roots
