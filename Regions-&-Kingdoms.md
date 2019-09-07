@@ -18,8 +18,7 @@
 
 ***
 
-# [[Paxia]]
-
+## [[Paxia]]
 * **Cado**
 * **Thrace**
   * Cypricus
@@ -28,7 +27,6 @@
 ***
 
 ## [[Ismir]]
-
 * **Idda**
   * Vidhelm
 * **Aard**
