@@ -34,3 +34,7 @@ A Dwarven stronghold deep within [[Slieve Uallach]], [[Bazdul]] is in tenuous re
 ***
 ## History
 TODO
+***
+## MISC NOTES/TODOs
+* Liscarn should be peppered with underground towns that built out from mining zones.  Bazdul would send prospectors out into Liscarn to find veins of ore etc, and a town would sprint up "inside" the mine, expanding into the mine as it got emptied out and branches of the mine were abandoned
+  * These same places would often be made into easily defensible forts and staging areas during times of war with Droghed and Gormveigh
