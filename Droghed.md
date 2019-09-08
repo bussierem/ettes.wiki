@@ -2,7 +2,7 @@
 ## Table of Contents
 1. [[Overview|Droghed#Overview]]
 <details>
-<summary>2. History</summary>
+<summary>2. [[History|Droghed#History]]</summary>
   
 * Test
 * Other
