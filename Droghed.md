@@ -171,15 +171,13 @@ Like with many of Droghed's alliances, their relationship with [[Inyl Anore]] is
 The only change that has happened in recent memory with the Elves was the few times there has been a Droghed-Bazdul war lately.  [[Inyl Anore]] immediately halted all trade and communications with Droghed for the duration of the conflict, and re-established both just as suddenly without saying a word about their reasons for the changes.  This lack of transparency has resulted in there being a large permanent question mark around the relationship between these two kingdoms, and there are factions in Droghed who believe that the Elves are merely biding their time before assisting their Dwarven allies in ridding the world of Droghed for good.
 ### Important Treaties
 #### The Forest and Marsh Pact
-**TODO**
+This series of documents details a combination of trade deals, peace treaties, and several other agreements between the kingdoms of Droghed and [[Gormveigh]], and serves as the basis for the sister-kingdom relationship the two share today.  Signed about 80 years after Droghed was founded, this document has grown and changed over the decades to account for new technology, new agreements, and new leaders in each kingdom.  To this day, there has been no successful attempts by either kingdom to break treaty in any lasting way, and all attempts to do so by either side stopped many years ago.
 #### The Bounty Accords
-**TODO**
-- 45 years ago, [[Arkados]] had sent out a fleet of ships to explore what (to them) was the "unexplored" continent of [[Tyrmore]].  While most ships arrived at either uninhabited parts of the west coast or small villages, the flagship of the fleet, "The Harken", arrived at Droghed.
-- Due to the size of The Harken, they couldn't risk docking at the smaller and less stable docks created by Droghed, and sent ashore only small boats to talk
-- Peace accords were swiftly reached after realizing the bounty of materials and goods that Droghed and [[Gormveigh]] could supply, and a trade treaty was struck between [[Arkados]] and Droghed (named "The Bounty Accords").
-- As a result of this, after The Harken departed, the then-city of Droghed went into overdrive, planning and preparing to become a new trade hub between the two continents.
-- Over the next few years, they imported stone from nearby mountains and converted the majority of the old wooden-stilt docks and bridges into stone with deeper foundations, still leaving all the necessary room for their farms.
-- They also massively expanded their docks to support the much larger ships anticipated, and over the next 10 years began constructing their own small fleet of large mercantile vessels -- a fleet that continues to grow.
+What started as a single set of documents detailing the first trade deals between [[Arkados]] and Droghed has now blossomed into one of the largest set of legal documents known to either kingdom.  These documents extensively detail trade deals, tariffs, import/export restrictions, along with ethics and procedures for the merchants of any kingdom involed in trade through Droghed's ports.  
+
+Constant modifications, updates, and addendums have been made to these Accords over their 55 year history to account for changes in trade, additions of new kingdoms to the agreements, and newly discovered technology and magic over the years.
+
+These documents have no definition of a peace treaty between any of the signing kingdoms, however -- these documents are purely commercial contracts and laws.
 ***
 ## Magic
 **TODO**
