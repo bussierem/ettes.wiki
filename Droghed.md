@@ -27,7 +27,7 @@
 </details>
 
 ## Overview
-- **Demonym**:  Droghan
+- <abbr title="Term used to describe the residents of a location">**Demonym**</abbr>:  Droghan
 
 Droghed is the largest and most prosperous kingdom on the continent of [[Tyrmore]].  It started early on as an agrarian village, but the hyper-fertile marshlands caused a town, and then a city to spring up in the marsh.  Built on wooden stilts, and now residing on a relatively new stonework set of bridges and platforms above the ground, Droghed is now a massive trading hub with a port to match.  Any trade between [[Tyrmore]] and the other continents happens through Droghed.  Despite outstripping [[Gormveigh]] by orders of magnitude in scale, Droghed recognizes it as a sister kingdom, as a result of a longstanding pact between the two kingdoms.  Nearly every city and town in the surrounding region of Eskra has sworn fealty to Droghed, and recognizes it as the capital.
 
@@ -173,7 +173,7 @@ A more detailed history of this can be found in both the [[History|Droghed#Histo
 	- Since Droghed does not depend on Inyl Anore for any critical goods in their economy, this has never been deemed enough of an issue to prevent war.
 - Strangely enough, when war stops between [[Bazdul]] and Droghed, Inyl Anore will almost immediately begin trade again with Droghed, completely unfazed by the attack on their allies.
 ### Important Treaties
-#### The Forest and the Fields Pact
+#### The Forest and the Marsh Pact
 **TODO**
 #### The Bounty Accords
 **TODO**
