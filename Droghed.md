@@ -3,8 +3,8 @@
 1. Overview
 <details>
   <summary>2. History</summary>
-  - Test
-  - Other
+  a. Test
+  b. Other
 </details>
 
 ## Overview
