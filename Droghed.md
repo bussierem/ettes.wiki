@@ -1,5 +1,11 @@
 # The Kingdom of Droghed  ([[Map|Droghed-Map]])
 
+1. Overview
+<details>
+<summary>2. History</summary
+  - Test
+  - Other
+</details>
 ## Overview
 - **Demonym**:  Droghan
 
