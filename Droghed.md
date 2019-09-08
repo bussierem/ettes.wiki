@@ -2,7 +2,7 @@
 ## Table of Contents
 1. [[Overview|Droghed#Overview]]
 <details>
-<summary>2. [[History|Droghed#History]]</summary>
+2. <summary>[[History|Droghed#History]]</summary>
 
 * [[Early History|Droghed#Early-History]]
 * [[The Expansion Coalition|Droghed#The-Expansion-Coalition]]
