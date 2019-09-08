@@ -2,7 +2,7 @@
 
 1. Overview
 <details>
-<summary>2. History</summary>
+  <summary>2. History</summary>
   - Test
   - Other
 </details>
