@@ -84,8 +84,14 @@ Relations with the Dwarves of [[Bazdul]] have remained tenuous still though -- T
 ## Government
 **TODO**
 ### Type
+Elective Monarchy -- Upon the death of the monarch, the noblility of Droghed will vote on a new monarch from amongst themselves.
 ### Current Leader
+Queen Lucrais
+- Elected upon the death of Queen Calaminag 4 years ago.
+- 31 year old female human
 ### Notes
+- If a noble house is found to be the direct or indirect cause of a monarch's death, they are forbidden from voting for the new monarch.
+- Queen Calaminag, loved by almost all for bringing about the Golden Age of Droghed through The Bounty Accords, died of illness at the age of 64.
 ***
 ## Economy
 **TODO**
