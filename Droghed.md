@@ -1,4 +1,4 @@
-# The Kingdom of <abbr title="\"droh-ged\"">Droghed</abbr>  ([[Map|Droghed-Map]])
+# The Kingdom of <abbr title="'droh-ged'">Droghed</abbr>  ([[Map|Droghed-Map]])
 ## Table of Contents
 <details>
   <summary>Click to expand</summary>
