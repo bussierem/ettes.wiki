@@ -18,12 +18,12 @@
    - [[Modern Day|Droghed#Modern-Day]]
 3. [[Government|Droghed#Government]]
 4. [[Economy|Droghed#Economy]]
-5. [[Religion|Droghed#Religion]]
+5. [[Religion|Droghed#Religion]] **TODO**
 6. [[Military|Droghed#Military]]
 7. [[Foreign Affairs|Droghed#Foreign-Affairs]]
    - [[Kingdom Relations|Droghed#Kingdom-Relations]]
    - [[Important Treaties|Droghed#Important-Treaties]]
-8. [[Magic|Droghed#Magic]]
+8. [[Magic|Droghed#Magic]] **TODO**
 </details>
 
 ## Overview
@@ -141,7 +141,7 @@ The modern military of Droghed is a very diversely trained group of soldiers due
 
 As a result of this, Droghed's army, called "The <abbr title="Pronunciation: 'lyat-noo'">Leathnú</abbr> Corps" as a holdover from their origins, is a very well-trained fighting force, but their tactics are very different tactics than those found on other continents, due to almost exclusively fighting either each other or the Bazdulian Dwarves.
 ### Military History
-Droghed would have had no need for any kind of military for a long time, due to being a relatively small and undisturbed agrarian society.  The Droghed armed forces sprang out of a combination of necessity, and in a close link to their rise to the kingdom they are today.
+Droghed would have had no need for any kind of military for a long time, due to being a relatively small and undisturbed agrarian society.  The Droghed armed forces sprang up through necessity and are closely linked to Droghed's rise to the kingdom they are today.
 
 The Droghed standing army was borne out of the necessity to defend the steadily expanding Tyrans headed south towards [[Bazdul]] in search of new lands to settle in.  The Expansion Coalition ("<abbr title="Pronunciation: 'lyat-noo'">Leathnú</abbr>") was eventually formed with Droghed as a member, and after it was disbanded, the armed forces they managed were absorbed into and administrated by Droghed.  After this, Droghed began to more seriously organize and train the military for future wars against [[Bazdul]].
 
