@@ -94,14 +94,17 @@ Queen Lucrais
 - Queen Calaminag, loved by almost all for bringing about the Golden Age of Droghed through The Bounty Accords, died of illness at the age of 64.
 ***
 ## Economy
-**TODO**
-### Primary Exports:
-### Trade Partners:
-### Wealth Distribution:
-- Nobility:
-- Upper Class:
-- Middle Class:
-- Lower Class:
+- **Primary Exports:**
+  - Food
+  - Spices
+  - Herbs
+- **Trade Partners:**
+  - [[Gormveigh]]
+  - [[Arkados]]
+  - [[Cypricus]]
+  - [[Inyl Anore]]
+- **Wealth Distribution:**
+![Droghed_Wealth](https://github.com/bussierem/ettes/blob/master/kingdom_stats/wealth_dist/Droghed.png)
 ***
 ## Religion
 **TODO**
