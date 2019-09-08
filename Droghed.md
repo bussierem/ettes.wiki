@@ -103,7 +103,7 @@ Queen Lucrais
   - [[Arkados]]
   - [[Cypricus]]
   - [[Inyl Anore]]
-- **Wealth Distribution:**
+
 ![Droghed_Wealth](https://github.com/bussierem/ettes/blob/master/kingdom_stats/wealth_dist/Droghed.png)
 ***
 ## Religion
