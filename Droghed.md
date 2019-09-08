@@ -1,16 +1,10 @@
 # The Kingdom of Droghed  ([[Map|Droghed-Map]])
 
 ## Overview
-**TODO**
 - **Demonym**:  Droghan
-- Built on marshland
-- Started purely agrarian
-- built city on wooden stilts at first above the marsh
-	- did this to keep the marsh open entirely for farmland
-- The incredibly fertile farmland yielded more crops that Droghed used to trade with other places, especially [[Gormveigh]] and [[Arkados]].
-- The Bridges of Droghed
-	- eventually the city upgraded from wooden stilts and rope/plank bridges to stonework pillars and reinforced stone/wood bridges
-	- This upgrade happened as a result of interaction between [[Arkados]] and Droghed through The Bounty Accords
+
+Droghed is the largest and most prosperous kingdom on the continent of [[Tyrmore]].  It started early on as an agrarian village, but the hyper-fertile marshlands caused a town, and then a city to spring up in the marsh.  Built on wooden stilts, and now residing on a relatively new stonework set of bridges and platforms above the ground, Droghed is now a massive trading hub with a port to match.  Any trade between [[Tyrmore]] and the other continents happens through Droghed.  Despite outstripping [[Gormveigh]] by orders of magnitude in scale, Droghed recognizes it as a sister kingdom, as a result of a longstanding pact between the two kingdoms.  Nearly every city and town in the surrounding region of Eskra has sworn fealty to Droghed, and recognizes it as the capital.
+
 ***
 ## History
 ### Early History
