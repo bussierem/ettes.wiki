@@ -1,5 +1,7 @@
 # The Kingdom of Droghed  ([[Map|Droghed-Map]])
 ## Table of Contents
+<details>
+  <summary>Click to expand</summary>
 1. [[Overview|Droghed#Overview]]
 2. [[History|Droghed#History]]
    - [[Early History|Droghed#Early-History]]
@@ -14,6 +16,14 @@
    - [[The First Harken Festival|Droghed#The-First-Harken-Festival]]
    - [[Modern Day|Droghed#Modern-Day]]
 3. [[Government|Droghed#Government]]
+4. [[Economy|Droghed#Economy]]
+5. [[Religion|Droghed#Religion]]
+6. [[Military|Droghed#Military]]
+7. [[Foreign Affairs|Droghed#Foreign-Affairs]]
+   - [[Kingdom Relations|Droghed#Kingdom-Relations]]
+   - [[Important Treaties|Droghed#Important-Treaties]]
+8. [[Magic|Droghed#Magic]]
+</details>
 
 ## Overview
 - **Demonym**:  Droghan
@@ -155,7 +165,7 @@ A more detailed history of this can be found in both the [[History|Droghed#Histo
 - Droghed now plays host to a healthy amount of tourism from Phobos
 - Droghed is the primary staging area of any trade that happens between Phobos and [[Tyrmore]]
 - [[Arkados]] provides Droghed and [[Gormveigh]] with a large amount of artisan goods, 'exotic' spices, plants, and animals, and many other crops that might not grow as well in the marshes of Droghed.
-#### Inyl Anore
+#### [[Inyl Anore]]
 - Trade with Inyl Anore consists entirely of luxury goods -- There is no critical goods that Inyl Anore can provide Droghed with.  As a result, trade is sparse, but when Elven ships come to port in Droghed, it is a very big deal especially amongst the wealthy.
 - Relations with the Elves fluctuate nearly as much as relations with [[Bazdul]], due mostly to the relationship Inyl Anore has with [[Bazdul]]
 	- See [[Inyl Anore]] for more details
@@ -174,7 +184,7 @@ A more detailed history of this can be found in both the [[History|Droghed#Histo
 - Over the next few years, they imported stone from nearby mountains and converted the majority of the old wooden-stilt docks and bridges into stone with deeper foundations, still leaving all the necessary room for their farms.
 - They also massively expanded their docks to support the much larger ships anticipated, and over the next 10 years began constructing their own small fleet of large mercantile vessels -- a fleet that continues to grow.
 ***
-## Magic in Droghed
+## Magic
 **TODO**
 ***
 ## MISC NOTES
