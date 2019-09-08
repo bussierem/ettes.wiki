@@ -4,8 +4,8 @@
 <details>
   <summary>2. History</summary>
 
-  a. Test
-  b. Other
+  1. Test
+  2. Other
 </details>
 
 ## Overview
