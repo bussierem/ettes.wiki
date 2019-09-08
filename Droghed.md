@@ -1,22 +1,19 @@
 # The Kingdom of Droghed  ([[Map|Droghed-Map]])
 ## Table of Contents
 1. [[Overview|Droghed#Overview]]
-<details>
-<summary>2. [[History|Droghed#History]]</summary>
-
-* [[Early History|Droghed#Early-History]]
-* [[The Expansion Coalition|Droghed#The-Expansion-Coalition]]
-* [[The Tyran Wars|Droghed#The-Tyran-Wars]]
-* [[The Forest and Marsh Pact|Droghed#The-Forest-And-Marsh-Pact]]
-* [[Droghed's Rise|Droghed#Drogheds-Rise]]
-* [[The Elves of Inyl Anore|Droghed#The-Elves-Of-Inyl-Anore]]
-* [[Arkados Arrives|Droghed#Arkados-Arrives]]
-* [[The Foundations Project|Droghed#The-Foundations-Project]]
-* [[The Charred Fields War|Droghed#The-Charred-Fields-War]]
-* [[The First Harken Festival|Droghed#The-First-Harken-Festival]]
-* [[Modern Day|Droghed#Modern-Day]]
-</details>
-  3. [[Government|Droghed#Government]]
+2. [[History|Droghed#History]]
+  * [[Early History|Droghed#Early-History]]
+  * [[The Expansion Coalition|Droghed#The-Expansion-Coalition]]
+  * [[The Tyran Wars|Droghed#The-Tyran-Wars]]
+  * [[The Forest and Marsh Pact|Droghed#The-Forest-And-Marsh-Pact]]
+  * [[Droghed's Rise|Droghed#Drogheds-Rise]]
+  * [[The Elves of Inyl Anore|Droghed#The-Elves-Of-Inyl-Anore]]
+  * [[Arkados Arrives|Droghed#Arkados-Arrives]]
+  * [[The Foundations Project|Droghed#The-Foundations-Project]]
+  * [[The Charred Fields War|Droghed#The-Charred-Fields-War]]
+  * [[The First Harken Festival|Droghed#The-First-Harken-Festival]]
+  * [[Modern Day|Droghed#Modern-Day]]
+3. [[Government|Droghed#Government]]
 
 ## Overview
 - **Demonym**:  Droghan
