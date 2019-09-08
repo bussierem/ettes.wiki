@@ -139,7 +139,7 @@ Queen <abbr title="Pronunciation: 'loo-craesh'">Lucrais</abbr>
 ### Modern Military
 The modern military of Droghed is a very diversely trained group of soldiers due to the varied number of terrains and climates within a short distance of Droghed.
 
-As a result of this, Droghed's army, called "The <abbr title="Pronunciation: 'lyat-noo'">Leathnú</abbr> Legion" as a holdover from their origins, is a very well-trained fighting force, but their tactics are very different tactics than those found on other continents, due to almost exclusively fighting either each other or the Bazdulian Dwarves.
+As a result of this, Droghed's army, called "The <abbr title="Pronunciation: 'lyat-noo'">Leathnú</abbr> Corps" as a holdover from their origins, is a very well-trained fighting force, but their tactics are very different tactics than those found on other continents, due to almost exclusively fighting either each other or the Bazdulian Dwarves.
 ### Military History
 Droghed would have had no need for any kind of military for a long time, due to being a relatively small and undisturbed agrarian society.  The Droghed armed forces sprang out of a combination of necessity, and in a close link to their rise to the kingdom they are today.
 
@@ -150,33 +150,27 @@ A more detailed history of this can be found in both the [[History|Droghed#Histo
 ## Foreign Affairs
 ### Kingdom Relations
 #### [[Gormveigh]]
-- each started independently of the other
-- [[Gormveigh]]'s famed explorers and woodsman eventually came across Droghed
-- Discussions revealed to the leaders of Droghed that the high quality lumber from the forests of [[Gormveigh]] could be highly beneficial to Droghed's efforts to build their bridges.
-- An alliance was struck between the two fledgling cities to trade lush food and goods from Droghed in return for high quality lumber and craftworks from [[Gormveigh]]
-- This high quality lumber was a turning point that allowed Droghed to occupy much larger swaths of the marsh they lived above
-- The cities have stayed mostly at peace through their history due to slowly growing into a symbiotic relationship -- if either tried to make war against the other, and destruction they do to each other only hurts their own economy.
-- in modern day, the two are inseparable sister-kingdoms with large trade routes between them.
+The relations between Droghed and [[Gormveigh]] are some of the most amicable to be found, the result of [[The Forest and Marsh Pact|Droghed#The-Forest-And-Marsh-Pact]].  The two kingdoms have experienced a completely uninterrupted time of peace since the day they first became aware of each other and signed the pact; There were a number of times that people from either side attempted to sabotage this relationship for their own gains, but these were thwarted swiftly by both sides.  Due to this and the longevity of the pact, there have been no attempts in recent memory to attempt sabotage, and neither kingdom's rulers through the years have shown any inclination towards breaking this.
+
+[[Gormveigh]] enjoys a symbiotic relationship with Droghed -- Droghed's massive trade markets and dominance over intercontinental trade makes them an ideal partner for [[Gormveigh]] to gain access to the wider world for trade, while the architects, craftsman, and hunters of [[Gormveigh]] have long provided high quality materials and skills to Droghed in whatever venture they are needed for, including [[The Foundations Project|Droghed#The-Foundations-Project]].  As of modern day, Droghed and [[Gormveigh]] consider themselves sister kingdoms, and are nearly a single entity when it comes to any politics with external forces.
 #### [[Bazdul]]
-- relationship with [[Bazdul]] goes through an incongruous fluctuation between tenuous trade and peace, and near to outright war
-- This is mostly due to the iron grip [[Bazdul]] holds on Liscarn, the southern region of [[Tyrmore]]
-	- Many rulers in the north find themselves wishing to expand, resulting in war
-	- Other rulers realize the benefit of the craftsmanship, masonry, and gems that come from trade, and will attempt to patch things up
-- As a result of this fluctuation between peace and war, [[Bazdul]] has quite an upper hand in negotiations, and thus has been able to make more demands on Droghed at times, especially during the transition from wartime to peace.
+The relationship with [[Bazdul]] is a long, bloody, and complicated story.  Details of their history can be found in the [[History|Droghed#History]] section, suffice to say they have rarely been on amicable terms with each other.
+
+Lately, this has begun to change for the better.  The shellshock of the events of [[The Charred Fields War|Droghed#The-Charred-Fields-War]] has shaken each kingdom, and they have been slowly working to build a ceasefire between each other, careful not to start any border disputes between Eskra and Liscarn.
+
+This relationship has been helped thanks to the large amount of overseas trade happening in Droghed.  [[Bazdul]] has begun sending well guarded trade caravans to Droghed in the hopes of joining in the last few [[Harken Festivals|Droghed#The-First-Harken-Festival]], and Droghed has been able to accommodate them, although tensions were quite high among the populace.  This decision to open trade with [[Bazdul]] has been an especially contentious one due to the citizens of Eskra having the events of [[The Charred Fields War|Droghed#The-Charred-Fields-War]] still burned into their minds, and many political moves have been made to convince the new Queen Lucrais to abandon this idea set forth by her predecessor.  For now though, a shaky truce is in place.
 #### [[Arkados]]
-- Due in part to the massive distance between the two kingdoms, the relationship with [[Arkados]] has always been a peaceful one, born entirely through commerce.  [[Arkados]] is singly responsible for sparking a massive reconstruction process of Droghed in order to accommodate new trade between the continents after explorers from [[Arkados]] came across Droghed (see [[The Bounty Accords|#The-Bounty-Accords]] for more information)
-- Droghed now plays host to a healthy amount of tourism from Phobos
-- Droghed is the primary staging area of any trade that happens between Phobos and [[Tyrmore]]
-- [[Arkados]] provides Droghed and [[Gormveigh]] with a large amount of artisan goods, 'exotic' spices, plants, and animals, and many other crops that might not grow as well in the marshes of Droghed.
+Due in part to the massive distance between the two kingdoms, the relationship with [[Arkados]] has always been a peaceful one, born entirely through commerce.  [[Arkados]] is singly responsible for sparking a massive reconstruction process of Droghed in order to accommodate new trade between the continents through [[The Bounty Accords|Droghed#The-Bounty-Accords]].
+
+Droghed now plays host to a healthy amount of tourism from [[Phobos]], and is the primary staging area of any trade that happens between [[Phobos]] and [[Tyrmore]].  During trading, [[Arkados]] provides Droghed and [[Gormveigh]] with a large amount of artisan goods, 'exotic' spices, plants, and animals, and many other crops that might not grow as well in the marshes of Droghed.
+
+Although [[The Bounty Accords|Droghed#The-Bounty-Accords]] define a large set of trade deals between the two kingdoms, there is no official peace treaty between the two -- so far, war has merely been "bad for business" for each and, due to the large distance between the kingdoms, logistically a very bad idea.  Any negative feelings are quickly ironed over for fear of losing trade connections, and longstanding grievances are often handled through addendums to the Accords.
 #### [[Inyl Anore]]
-- Trade with [[Inyl Anore]] consists entirely of luxury goods -- There is no critical goods that [[Inyl Anore]] can provide Droghed with.  As a result, trade is sparse, but when Elven ships come to port in Droghed, it is a very big deal especially amongst the wealthy.
-- Relations with the Elves fluctuate nearly as much as relations with [[Bazdul]], due mostly to the relationship [[Inyl Anore]] has with [[Bazdul]]
-	- See [[Inyl Anore]] for more details
-- When Droghed goes to war with [[Bazdul]], [[Inyl Anore]] will often halt trade with them as a sign of respect to [[Bazdul]]
-	- Since Droghed does not depend on [[Inyl Anore]] for any critical goods in their economy, this has never been deemed enough of an issue to prevent war.
-- Strangely enough, when war stops between [[Bazdul]] and Droghed, [[Inyl Anore]] will almost immediately begin trade again with Droghed, completely unfazed by the attack on their allies.
+Like with many of Droghed's alliances, their relationship with [[Inyl Anore]] is one borne entirely of commerce.  Trade between them happened slightly before Arkados arrived, but it has never been for goods that Droghed **needed** -- luxury and artisanal goods are the large majority of imported goods from the Elves.
+
+The only change that has happened in recent memory with the Elves was the few times there has been a Droghed-Bazdul war lately.  [[Inyl Anore]] immediately halted all trade and communications with Droghed for the duration of the conflict, and re-established both just as suddenly without saying a word about their reasons for the changes.  This lack of transparency has resulted in there being a large permanent question mark around the relationship between these two kingdoms, and there are factions in Droghed who believe that the Elves are merely biding their time before assisting their Dwarven allies in ridding the world of Droghed for good.
 ### Important Treaties
-#### The Forest and the Marsh Pact
+#### The Forest and Marsh Pact
 **TODO**
 #### The Bounty Accords
 **TODO**
