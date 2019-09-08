@@ -2,7 +2,7 @@
 ## Table of Contents
 1. [[Overview|Droghed#Overview]]
 <details>
-2. <summary>[[History|Droghed#History]]</summary>
+<summary>2. [[History|Droghed#History]]</summary>
 
 * [[Early History|Droghed#Early-History]]
 * [[The Expansion Coalition|Droghed#The-Expansion-Coalition]]
@@ -16,7 +16,7 @@
 * [[The First Harken Festival|Droghed#The-First-Harken-Festival]]
 * [[Modern Day|Droghed#Modern-Day]]
 </details>
-3. [[Government|Droghed#Government]]
+  3. [[Government|Droghed#Government]]
 
 ## Overview
 - **Demonym**:  Droghan
