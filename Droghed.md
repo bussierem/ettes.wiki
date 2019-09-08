@@ -1,8 +1,8 @@
-# The Kingdom of Droghed  ([[Map|Droghed-Map]])
+# The Kingdom of <abbr title="\"droh-ged\"">Droghed</abbr>  ([[Map|Droghed-Map]])
 ## Table of Contents
 <details>
   <summary>Click to expand</summary>
-  
+
 1. [[Overview|Droghed#Overview]]
 2. [[History|Droghed#History]]
    - [[Early History|Droghed#Early-History]]
@@ -108,7 +108,6 @@ Relations with the Dwarves of [[Bazdul]] have remained tenuous still though -- T
 
 ***
 ## Government
-**TODO**
 ### Type
 Elective Monarchy -- Upon the death of the monarch, the noblility of Droghed will vote on a new monarch from amongst themselves.
 ### Current Leader
