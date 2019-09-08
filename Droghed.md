@@ -3,10 +3,20 @@
 1. [[Overview|Droghed#Overview]]
 <details>
 <summary>2. [[History|Droghed#History]]</summary>
-  
-* Test
-* Other
+
+* [[Early History|Droghed#Early-History]]
+* [[The Expansion Coalition|Droghed#The-Expansion-Coalition]]
+* [[The Tyran Wars|Droghed#The-Tyran-Wars]]
+* [[The Forest and Marsh Pact|Droghed#The-Forest-And-Marsh-Pact]]
+* [[Droghed's Rise|Droghed#Drogheds-Rise]]
+* [[The Elves of Inyl Anore|Droghed#The-Elves-Of-Inyl-Anore]]
+* [[Arkados Arrives|Droghed#Arkados-Arrives]]
+* [[The Foundations Project|Droghed#The-Foundations-Project]]
+* [[The Charred Fields War|Droghed#The-Charred-Fields-War]]
+* [[The First Harken Festival|Droghed#The-First-Harken-Festival]]
+* [[Modern Day|Droghed#Modern-Day]]
 </details>
+3. [[Government|Droghed#Government]]
 
 ## Overview
 - **Demonym**:  Droghan
@@ -83,7 +93,7 @@ In this Harken Festival, trade went on for nearly a fortnight -- almost every ho
 
 Today, despite there being a fairly regular schedule of ships trading at all times of the year, Tyrans and Arkadians still celebrate a "Harken Festival" every 5 years.  As happened in the first festival, a large fleet of vessels comes from [[Arkados]] on the first day of the festival, and trade lasts for a full fortnight as the two kingdoms celebrate the meeting that brought them both so much prosperity.
 
-### The Age of Plenty
+### Modern Day
 This brings us to modern day Droghed -- a place of wealth and large scale commerce;  grand stoneworks bridges and foundations extending into marshland, with large farms covering the open marsh below the city.  Droghed is experiencing their Golden Age currently thanks to almost 50 years of trade with [[Arkados]]. The expansion of the trade networks in [[Phobos]] more recently opened up trade to the rest of [[Phobos]] as well, which has only made Droghed more popular and more plentiful.
 
 Relations with the Dwarves of [[Bazdul]] have remained tenuous still though -- This is the longest that [[Bazdul]] and the kingdoms of Eskra have gone without a major war, and many believe this is a powderkeg just waiting for a spark.  In the meantime though, with the memory of Cuitra seared into the memories of Eskrans and Bazdulians alike, a shaky trade deal has very recently opened up small amounts of trade between Droghed and [[Bazdul]], which may lead to good (or very bad) things in the future of Droghed.
