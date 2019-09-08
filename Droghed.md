@@ -2,6 +2,7 @@
 ## Table of Contents
 <details>
   <summary>Click to expand</summary>
+  
 1. [[Overview|Droghed#Overview]]
 2. [[History|Droghed#History]]
    - [[Early History|Droghed#Early-History]]
