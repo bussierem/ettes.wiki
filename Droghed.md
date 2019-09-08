@@ -1,6 +1,6 @@
 # The Kingdom of Droghed  ([[Map|Droghed-Map]])
 ## Table of Contents
-1. Overview
+1. [[#Overview]]
 <details>
 <summary>2. History</summary>
   
