@@ -174,7 +174,7 @@ A more detailed history of this can be found in both the [[History|Droghed#Histo
 	- Since Droghed does not depend on Inyl Anore for any critical goods in their economy, this has never been deemed enough of an issue to prevent war.
 - Strangely enough, when war stops between [[Bazdul]] and Droghed, Inyl Anore will almost immediately begin trade again with Droghed, completely unfazed by the attack on their allies.
 ### Important Treaties
-#### The Forest and the Fields Pact
+#### The Forest and the Marsh Pact
 **TODO**
 #### The Bounty Accords
 **TODO**
