@@ -112,7 +112,7 @@ Relations with the Dwarves of [[Bazdul]] have remained tenuous still though -- T
 ### Type
 Elective Monarchy -- Upon the death of the monarch, the noblility of Droghed will vote on a new monarch from amongst themselves.
 ### Current Leader
-Queen <abbrev title="Pronunciation: 'loo-craesh'">Lucrais</abbr>
+Queen <abbr title="Pronunciation: 'loo-craesh'">Lucrais</abbr>
 - Elected upon the death of Queen Calaminag 4 years ago.
 - 31 year old female human
 ### Notes
