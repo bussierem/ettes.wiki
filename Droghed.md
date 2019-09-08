@@ -55,7 +55,7 @@ The Forest and Marsh Pact marked the beginning of a meteoric rise in Droghed's p
 
 Between the Forest and Marsh Pact and the absorption of The Expansion Coalition, Droghed had officially established itself as a true kingdom and the newly anointed capital of [[Tyrmore]] alongside its sister city, [[Gormveigh]].
 
-### The Elves of Inyl Anore
+### The Elves of [[Inyl Anore]]
 Shortly following the dissolution of The Expansion Coalition, Droghed's leadership decided that it was time to expand trade across the sea for the first time.  A small trading fleet was sent west, where they rather quickly found themselves on the shores of [[Orise]], the island region of [[Phobos]].  They were greeted by a large armed group of extremely wary Elves, but after a long discussion the Droghan diplomats managed to strike a small, shaky, but altogether fair trade deal with the Elves of [[Inyl Anore]].  This deal would establish the trade of livestock, masonry, and farmed goods from Droghed in return for luxury goods from the master craftsmen Elves.
 
 The behavior of the Elves would remain largely a mystery to Droghed;  They found out later that the Elves consider all Dwarves highly respected (**see [[Inyl Anore Religion|Inyl-Anore#Religion]]**), and even have communications and trade with the Bazdulian Dwarves.  Despite this, the Elves seemed to harbor no ill will to the Droghans for their history of violence against the Elves' allies.
@@ -137,11 +137,13 @@ Queen <abbr title="Pronunciation: 'loo-craesh'">Lucrais</abbr>
 ***
 ## Military
 ### Modern Military
-**TODO**
+The modern military of Droghed is a very diversely trained group of soldiers due to the varied number of terrains and climates within a short distance of Droghed.
+
+As a result of this, Droghed's army, called "The <abbr title="Pronunciation: 'lyat-noo'">Leathnú</abbr> Legion" as a holdover from their origins, is a very well-trained fighting force, but their tactics are very different tactics than those found on other continents, due to almost exclusively fighting either each other or the Bazdulian Dwarves.
 ### Military History
 Droghed would have had no need for any kind of military for a long time, due to being a relatively small and undisturbed agrarian society.  The Droghed armed forces sprang out of a combination of necessity, and in a close link to their rise to the kingdom they are today.
 
-The Droghed standing army was borne out of the necessity to defend the steadily expanding Tyrans headed sounth towards [[Bazdul]] in search of new lands to settle in.  The Expansion Coalition ("Leathnú") was eventually formed with Droghed as a member, and after it was disbanded, the armed forces they managed were absorbed into and administrated by Droghed.  After this, Droghed began to more seriously organize and train the military for future wars against [[Bazdul]].
+The Droghed standing army was borne out of the necessity to defend the steadily expanding Tyrans headed south towards [[Bazdul]] in search of new lands to settle in.  The Expansion Coalition ("<abbr title="Pronunciation: 'lyat-noo'">Leathnú</abbr>") was eventually formed with Droghed as a member, and after it was disbanded, the armed forces they managed were absorbed into and administrated by Droghed.  After this, Droghed began to more seriously organize and train the military for future wars against [[Bazdul]].
 
 A more detailed history of this can be found in both the [[History|Droghed#History]] section below, and in the [[History of Tyrmore|Tyrmore#History]]
 ***
@@ -162,17 +164,17 @@ A more detailed history of this can be found in both the [[History|Droghed#Histo
 	- Other rulers realize the benefit of the craftsmanship, masonry, and gems that come from trade, and will attempt to patch things up
 - As a result of this fluctuation between peace and war, [[Bazdul]] has quite an upper hand in negotiations, and thus has been able to make more demands on Droghed at times, especially during the transition from wartime to peace.
 #### [[Arkados]]
-- Due in part to the massive distance between the two kingdoms, the relationship with [[Arkados]] has always been a peaceful one, born entirely through commerce.  [[Arkados]] is singly responsible for sparking a massive reconstruction process of Droghed in order to accomodate new trade between the continents after explorers from [[Arkados]] came across Droghed (see [[The Bounty Accords|#The-Bounty-Accords]] for more information)
+- Due in part to the massive distance between the two kingdoms, the relationship with [[Arkados]] has always been a peaceful one, born entirely through commerce.  [[Arkados]] is singly responsible for sparking a massive reconstruction process of Droghed in order to accommodate new trade between the continents after explorers from [[Arkados]] came across Droghed (see [[The Bounty Accords|#The-Bounty-Accords]] for more information)
 - Droghed now plays host to a healthy amount of tourism from Phobos
 - Droghed is the primary staging area of any trade that happens between Phobos and [[Tyrmore]]
 - [[Arkados]] provides Droghed and [[Gormveigh]] with a large amount of artisan goods, 'exotic' spices, plants, and animals, and many other crops that might not grow as well in the marshes of Droghed.
 #### [[Inyl Anore]]
-- Trade with Inyl Anore consists entirely of luxury goods -- There is no critical goods that Inyl Anore can provide Droghed with.  As a result, trade is sparse, but when Elven ships come to port in Droghed, it is a very big deal especially amongst the wealthy.
-- Relations with the Elves fluctuate nearly as much as relations with [[Bazdul]], due mostly to the relationship Inyl Anore has with [[Bazdul]]
+- Trade with [[Inyl Anore]] consists entirely of luxury goods -- There is no critical goods that [[Inyl Anore]] can provide Droghed with.  As a result, trade is sparse, but when Elven ships come to port in Droghed, it is a very big deal especially amongst the wealthy.
+- Relations with the Elves fluctuate nearly as much as relations with [[Bazdul]], due mostly to the relationship [[Inyl Anore]] has with [[Bazdul]]
 	- See [[Inyl Anore]] for more details
-- When Droghed goes to war with [[Bazdul]], Inyl Anore will often halt trade with them as a sign of respect to [[Bazdul]]
-	- Since Droghed does not depend on Inyl Anore for any critical goods in their economy, this has never been deemed enough of an issue to prevent war.
-- Strangely enough, when war stops between [[Bazdul]] and Droghed, Inyl Anore will almost immediately begin trade again with Droghed, completely unfazed by the attack on their allies.
+- When Droghed goes to war with [[Bazdul]], [[Inyl Anore]] will often halt trade with them as a sign of respect to [[Bazdul]]
+	- Since Droghed does not depend on [[Inyl Anore]] for any critical goods in their economy, this has never been deemed enough of an issue to prevent war.
+- Strangely enough, when war stops between [[Bazdul]] and Droghed, [[Inyl Anore]] will almost immediately begin trade again with Droghed, completely unfazed by the attack on their allies.
 ### Important Treaties
 #### The Forest and the Marsh Pact
 **TODO**
