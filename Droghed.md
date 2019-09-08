@@ -49,13 +49,42 @@ Together with the Arkadians, Droghed crafted a document over the next few months
 As they prepared to leave, they also discussed at length with the Droghan dockworkers about the possibility of expanding the docks of Droghed to properly extend into deeper waters, be reinforced, and expanded to support more trade.  Droghed merchants very much agreed, and would go on to discuss this with their superiors.
 
 ### The Foundations Project
-**TODO**
+The Bounty Accords, along with subsequent discussion with the merchants and the visiting Arkadians, sparked great plans in the minds of Droghed's current queen, Queen Calaminag.  She immediately brought together advisors from both Droghed and Gormveigh; Architects, Planners, Masons, Carpenters, and some of each kingdom's finest magical talent.  Together over the course of the next year, put together what would eventually be called "The Foundations Project", or "Buntionscadal" [_buhn-tun-scuhdul_].
+
+This massive construction project intended to completely overhaul the entirety of Droghed.  Replacing the majority of lumber that was used to construct the stilts, foundations, and bridges of Droghed with masonry and metal, with wood for additional lattice.   This project would begin at the docks, however -- Calaminag intended to have her kingdom's docks be the finest they could when the Arkadians returned in a few years.   Thus the project began -- an enormous undertaking that ended up pulling in thousands of workers from across Eskra, with Droghan and Gormian mages pouring mana into the project to support the difficult process of replacing critical foundations without bringing down the entire kingdom into the marshland below.
+
+By the time the Arkadians returned, 6 years later, the docks were more than complete, along with certain other portions of Droghed.  Construction would continue well past the Arkadians return though, and the city would not be completely finished until nearly 2 decades after it started.  Unfortunately, construction would be hampered by a war that would explode in Liscarn...
+
 ### The Charred Fields War
-**TODO**
-### The Siege of Uallach
-**TODO**
+Disputes were common over where the actual border of Eskra and Liscarn was;  This was easy to dispute, given that the border was not associated with any major geographical landmarks like a river.  What started as another of these disputes devolved into what would be one of the more devastating wars between the nations in Eskra and the Bazdulian Dwarves.
+
+Bazdul had begun sending prospectors out into Liscarn, intending to both establish defensible forts, and to find rich veins of metal outside their mountainhome.  One such place they settled on was quite near the northern border of Liscarn.
+
+The resulting mine and burrow-town that was carved out became the source of an argument over whether the miners of that place were actually beginning to mine underneath the border of the two regions, and whether this constituted a breaking of the treaty.  Domhnall Corragh, the ruler of the city of a city called Cuitra that existed near the southern border of Eskra, used this as an excuse to satisfy a deep-seated need for power and more land, and made the executive decision that the Dwarves had broken their treaty, and that this was an act of war.  Before anyone had heard of his declaration, he took his rather impressive army, and marched south, laying waste to any dwarven settlement he came across.
+
+What happened after that was nothing short of utter tragedy for both sides of the conflict.  Domhnall's men were merciless and amoral in their execution of their duty -- combatants and civilians alike were put to death, entire towns and villages were burned while their occupants slept, and mines were caved in with magic while the miners remained trapped inside.  Domhnall had always been known for his hatred of the Dwarves, but he finally had found an outlet for it.
+
+The Dwarves responded in a way nobody could have predicted.  They employed a group of Dwarves that nobody recognized from any point in the history of Bazdul;  Strange, ashen-skinned dwarves wearing cloaks.  Speculation runs rampant among Droghan scholars as to where these newcomers came from, but as of yet, no answer has been found.  Attempts to capture them during the war only resulted in the strange dwarves self-immolating, becoming ash in seconds.  The newcomers would forever be known for their function in the war, though, and would be the reason for this war being known as "The Charred Fields War".
+
+The Dwarves of Bazdul responded themselves in the normal way -- meeting Domhnall's men on the field of battle.  What Domhnall and his generals did not realize was that this was merely a distraction to get the strange new Dwarves past Domhnall undetected.  They moved back north behind him, following the trail of destruction he had left, and responded by not only attacking, but **decimating** Eskran villages and towns, on a direct warpath towards Domhnall's own city of Cuitra.  Once there, the Dwarves took to the single task of laying waste to Cuitra.  They sieged the city, penetrating the walls with brutal efficiency, and destroyed the town.  They didn't just burn down buildings and kill the residents, like Domhnall's men had.  Through whatever terrible magic they wielded, they melted stone, they melted metal, and they seared the very earth that Cuitra had stood upon.  To this day, that land is still a barren charred husk, resistant even to magical attempts to cure the blight on the land.
+
+Once their task was complete, every single one of the strange new Dwarves self-immolated on the spot, removing any trace they had existed.  Without the eyewitness accounts of the less than 20 people who managed to escape Cuitra, there might not have been any evidence at all that these new Dwarves had even existed.
+
+Oddly, almost as if they knew that the strange dwarves had finished their destruction, the Bazdulian Dwarves fighting Domhnall's men immediately called for a ceasefire, and negotiated with Droghed's diplomats that, if Droghed would grant them Domhnall and all his men as prisoners of war, they would agree to return to the old treaty determining the borders of Eskra and Liscarn.  Negotiations were swift, as Queen Calaminag was furious with Domhnall for his actions and their results.  Domhnall and his men were taken as prisoners into Bazdul, and were never heard from again.
+
+### The First Harken Festival
+Three years after The Charred Fields War, and a total of 7 years after the Arkadians first set foot in Droghed, Arkadian merchants returned as promised.  They brought with them no less than a dozen massive merchant ships, laden with goods from across Phobos, and even a vessel from the city-state of [[Cypricus]].  Among the people coming from Arkados was no less than Arkados' king himself, King Dastol.  During the time the Arkadians spent in Droghed, he met with every noble in Droghed, and was able to discuss further terms for The Bounty Accord with Queen Calaminag, adding a new addendum to the trade deal that benefited each side greatly going forward.
+
+Droghed had come to this trade equally well prepared, having spent the same seven years filling their newly built storehouses with goods from Droghed, Gormveigh, and every Eskran city large enough to take part in the event.  The day the Arkadians arrived is remembered in Droghed as "Harken Festival", named after the vessel that first landed in Droghed.
+
+In this Harken Festival, trade went on for nearly a fortnight -- almost every hour for 2 weeks was nonstop trading.  Merchants kept stores staffed all day and night, and people came from all over Eskra to see the Arkadians, and to buy the new exotic goods they had brought.  
+
+Today, despite there being a fairly regular schedule of ships trading at all times of the year, Tyrans and Arkadians still celebrate a "Harken Festival" every 5 years.  As happened in the first festival, a large fleet of vessels comes from Arkados on the first day of the festival, and trade lasts for a full fortnight as the two kingdoms celebrate the meeting that brought them both so much prosperity.
+
 ### The Age of Plenty
-**TODO**  (SHORT "MODERN DROGHED" DESCRIPTION)
+This brings us to modern day Droghed -- a place of wealth and large scale commerce;  grand stoneworks bridges and foundations extending into marshland, with large farms covering the open marsh below the city.  Droghed is experiencing their Golden Age currently thanks to almost 50 years of trade with Arkados. The expansion of the trade networks in Phobos more recently opened up trade to the rest of Phobos as well, which has only made Droghed more popular and more plentiful.
+
+Relations with the Dwarves of Bazdul have remained tenuous still though -- This is the longest that Bazdul and the kingdoms of Eskra have gone without a major war, and many believe this is a powderkeg just waiting for a spark.  In the meantime though, with the memory of Cuitra seared into the memories of Eskrans and Bazdulians alike, a shaky trade deal has very recently opened up small amounts of trade between Droghed and Bazdul, which may lead to good (or very bad) things in the future of Droghed.
 
 ***
 ## Government
