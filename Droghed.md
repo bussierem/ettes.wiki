@@ -27,7 +27,7 @@
 </details>
 
 ## Overview
-- <def title="Term used to describe the residents of a location">**Demonym**</def>:  Droghan
+- <abbr title="Term used to describe the residents of a location">**Demonym**</abbr>:  Droghan
 
 Droghed is the largest and most prosperous kingdom on the continent of [[Tyrmore]].  It started early on as an agrarian village, but the hyper-fertile marshlands caused a town, and then a city to spring up in the marsh.  Built on wooden stilts, and now residing on a relatively new stonework set of bridges and platforms above the ground, Droghed is now a massive trading hub with a port to match.  Any trade between [[Tyrmore]] and the other continents happens through Droghed.  Despite outstripping [[Gormveigh]] by orders of magnitude in scale, Droghed recognizes it as a sister kingdom, as a result of a longstanding pact between the two kingdoms.  Nearly every city and town in the surrounding region of Eskra has sworn fealty to Droghed, and recognizes it as the capital.
 
