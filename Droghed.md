@@ -145,7 +145,7 @@ Droghed would have had no need for any kind of military for a long time, due to 
 
 The Droghed standing army was borne out of the necessity to defend the steadily expanding Tyrans headed south towards [[Bazdul]] in search of new lands to settle in.  The Expansion Coalition ("<abbr title="Pronunciation: 'lyat-noo'">Leathnú</abbr>") was eventually formed with Droghed as a member, and after it was disbanded, the armed forces they managed were absorbed into and administrated by Droghed.  After this, Droghed began to more seriously organize and train the military for future wars against [[Bazdul]].
 
-A more detailed history of this can be found in both the [[History|Droghed#History]] section below, and in the [[History of Tyrmore|Tyrmore#History]]
+A more detailed history of this can be found in both the [[History|Droghed#History]] section above, and in the [[History of Tyrmore|Tyrmore#History]]
 ***
 ## Foreign Affairs
 ### Kingdom Relations
