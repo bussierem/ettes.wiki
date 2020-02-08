@@ -22,7 +22,7 @@
 6. [[Military|Droghed#Military]]
 7. [[Foreign Affairs|Droghed#Foreign-Affairs]]
    - [[Kingdom Relations|Droghed#Kingdom-Relations]]
-   - [[Important Treaties|Droghed#Important-Treaties]]
+   - [[Important Documents|Droghed#Important-Documents]]
 8. [[Magic|Droghed#Magic]] **TODO**
 </details>
 
@@ -169,7 +169,7 @@ Although [[The Bounty Accords|Droghed#The-Bounty-Accords]] define a large set of
 Like with many of Droghed's alliances, their relationship with [[Inyl Anore]] is one borne entirely of commerce.  Trade between them happened slightly before Arkados arrived, but it has never been for goods that Droghed **needed** -- luxury and artisanal goods are the large majority of imported goods from the Elves.
 
 The only change that has happened in recent memory with the Elves was the few times there has been a Droghed-Bazdul war lately.  [[Inyl Anore]] immediately halted all trade and communications with Droghed for the duration of the conflict, and re-established both just as suddenly without saying a word about their reasons for the changes.  This lack of transparency has resulted in there being a large permanent question mark around the relationship between these two kingdoms, and there are factions in Droghed who believe that the Elves are merely biding their time before assisting their Dwarven allies in ridding the world of Droghed for good.
-### Important Treaties
+### Important Documents
 #### The Forest and Marsh Pact
 This series of documents details a combination of trade deals, peace treaties, and several other agreements between the kingdoms of Droghed and [[Gormveigh]], and serves as the basis for the sister-kingdom relationship the two share today.  Signed about 80 years after Droghed was founded, this document has grown and changed over the decades to account for new technology, new agreements, and new leaders in each kingdom.  To this day, there has been no successful attempts by either kingdom to break treaty in any lasting way, and all attempts to do so by either side stopped many years ago.
 #### The Bounty Accords
